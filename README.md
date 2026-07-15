@@ -9,7 +9,7 @@
 - 🎓 **B.Tech CSE (AI & ML)** Student
 - 💻 Exploring **DSA**, **Competitive Programming**, **Data Science**, and **Web Development**
 - 🌐 Building projects with the **MERN stack** and Python's data science ecosystem
-- 📍 Based in **Delhi, India**
+- 📍 Based in **Delhi NCR, India**
 
 <hr>
 
