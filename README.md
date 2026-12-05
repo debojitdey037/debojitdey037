@@ -67,6 +67,14 @@
 
 <hr>
 
+## 🚀 Contribution Space Shooter
+
+<p align="center">
+  <img src="./gh-space-shooter.gif" alt="Space shooter animation of my GitHub contributions" width="100%" />
+</p>
+
+<hr>
+
 ## 🎯 Competitive Programming
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Coder_2006_24/)
@@ -84,14 +92,6 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=debojitdey037&theme=radical" width="60%" />
-</p>
-
-<hr>
-
-## 🚀 Contribution Space Shooter
-
-<p align="center">
-  <img src="./gh-space-shooter.gif" alt="Space shooter animation of my GitHub contributions" width="100%" />
 </p>
 
 <hr>
