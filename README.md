@@ -63,7 +63,6 @@
 |---|---|
 | [stdlib](https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+author%3Adebojitdey037+is%3Amerged) | ![stdlib merged PRs](https://img.shields.io/github/issues-search?query=org%3Astdlib-js%20is%3Apr%20author%3Adebojitdey037%20is%3Amerged&label=merged&color=8957e5) |
 | [OpenVINO](https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+author%3Adebojitdey037+is%3Amerged) | ![OpenVINO merged PRs](https://img.shields.io/github/issues-search?query=org%3Aopenvinotoolkit%20is%3Apr%20author%3Adebojitdey037%20is%3Amerged&label=merged&color=8957e5) |
-| **All external repositories** | ![Total merged PRs](https://img.shields.io/github/issues-search?query=is%3Apr%20author%3Adebojitdey037%20is%3Amerged%20-user%3Adebojitdey037&label=merged&color=2ea44f) |
 
 <hr>
 
