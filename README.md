@@ -57,6 +57,7 @@
 
 <hr>
 
+<!--OSS:START-->
 ## 🌍 Open Source
 
 | Organization | Merged PRs |
@@ -68,6 +69,7 @@
 | [KubeScape.io](https://github.com/kubescape/kubescape.io) | ![KubeScape.io merged PRs](https://img.shields.io/github/issues-search?query=repo%3Akubescape%2Fkubescape.io%20is%3Apr%20author%3Adebojitdey037%20is%3Amerged&label=merged&color=8957e5) |
 | [OpenVINO](https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+author%3Adebojitdey037+is%3Amerged) | ![OpenVINO merged PRs](https://img.shields.io/github/issues-search?query=org%3Aopenvinotoolkit%20is%3Apr%20author%3Adebojitdey037%20is%3Amerged&label=merged&color=8957e5) |
 | [Backstage](https://github.com/pulls?q=is%3Apr+org%3Abackstage+author%3Adebojitdey037+is%3Amerged) | ![Backstage merged PRs](https://img.shields.io/github/issues-search?query=org%3Abackstage%20is%3Apr%20author%3Adebojitdey037%20is%3Amerged&label=merged&color=8957e5) |
+<!--OSS:END-->
 
 <hr>
 
