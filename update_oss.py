@@ -4,6 +4,7 @@ import json, os, re, urllib.parse, urllib.request
 USER = "debojitdey037"
 PER_PROJECT = 4  # PR titles shown in each row
 CNCF_ORGS = {"backstage", "kubescape", "meshery", "kyverno", "dapr", "openfga", "oras-project"}
+EXCLUDE = {"kjaid0341-creator/VEHICLE-MANAGEMENT-", "arnavarya001/PeakCut-Clipping"}
 START, END = "<!--OSS:START-->", "<!--OSS:END-->"
 
 
@@ -23,7 +24,7 @@ def search(state):
         data = get(f"/search/issues?q={q}&per_page=100&page={page}")
         items += data["items"]
         if not data["items"] or len(items) >= data["total_count"]:
-            return items
+            return [p for p in items if repo_of(p) not in EXCLUDE]
         page += 1
 
 
