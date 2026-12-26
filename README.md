@@ -58,17 +58,23 @@
 <hr>
 
 <!--OSS:START-->
-## 🌍 Open Source
+## 🧩 Open-source contributions
 
-| Organization | Merged PRs |
-|---|---|
-| [stdlib](https://github.com/stdlib-js/stdlib/pulls?q=is%3Apr+author%3Adebojitdey037+is%3Amerged) | ![stdlib merged PRs](https://img.shields.io/github/issues-search?query=org%3Astdlib-js%20is%3Apr%20author%3Adebojitdey037%20is%3Amerged&label=merged&color=8957e5) |
-| [Meshery](https://github.com/pulls?q=is%3Apr+org%3Ameshery+author%3Adebojitdey037+is%3Amerged) | ![Meshery merged PRs](https://img.shields.io/github/issues-search?query=org%3Ameshery%20is%3Apr%20author%3Adebojitdey037%20is%3Amerged&label=merged&color=8957e5) |
-| [KubeScape](https://github.com/kubescape/kubescape) | ![KubeScape merged PRs](https://img.shields.io/github/issues-search?query=repo%3Akubescape%2Fkubescape%20is%3Apr%20author%3Adebojitdey037%20is%3Amerged&label=merged&color=8957e5) |
-| [Music Blocks](https://github.com/sugarlabs/musicblocks/pulls?q=is%3Apr+author%3Adebojitdey037+is%3Amerged) | ![Music Blocks merged PRs](https://img.shields.io/github/issues-search?query=repo%3Asugarlabs%2Fmusicblocks%20is%3Apr%20author%3Adebojitdey037%20is%3Amerged&label=merged&color=8957e5) |
-| [KubeScape.io](https://github.com/kubescape/kubescape.io) | ![KubeScape.io merged PRs](https://img.shields.io/github/issues-search?query=repo%3Akubescape%2Fkubescape.io%20is%3Apr%20author%3Adebojitdey037%20is%3Amerged&label=merged&color=8957e5) |
-| [OpenVINO](https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+author%3Adebojitdey037+is%3Amerged) | ![OpenVINO merged PRs](https://img.shields.io/github/issues-search?query=org%3Aopenvinotoolkit%20is%3Apr%20author%3Adebojitdey037%20is%3Amerged&label=merged&color=8957e5) |
-| [Backstage](https://github.com/pulls?q=is%3Apr+org%3Abackstage+author%3Adebojitdey037+is%3Amerged) | ![Backstage merged PRs](https://img.shields.io/github/issues-search?query=org%3Abackstage%20is%3Apr%20author%3Adebojitdey037%20is%3Amerged&label=merged&color=8957e5) |
+**76 merged pull requests** across 9 upstream projects. [See all merged PRs →](https://github.com/pulls?q=is%3Apr%20author%3Adebojitdey037%20-user%3Adebojitdey037%20is%3Amerged)
+
+| Project | Merged work |
+| --- | --- |
+| [**stdlib-js/stdlib**](https://github.com/stdlib-js/stdlib) · ✨ The fundamental numerical library for… | [refactor: use \`constants/float64/nan\` in \`stats/base/dists/logistic/kurtosis\`](https://github.com/stdlib-js/stdlib/pull/17732) · [refactor: use \`constants/float64/nan\` in \`stats/base/dists/lognormal/median\`](https://github.com/stdlib-js/stdlib/pull/17733) · [refactor: use \`constants/float64/nan\` in \`stats/base/dists/negative-binomial/mean\`](https://github.com/stdlib-js/stdlib/pull/17734) · [refactor: use \`constants/float64/nan\` in \`stats/base/dists/normal/median\`](https://github.com/stdlib-js/stdlib/pull/17736) · **36 merged** |
+| [**kubescape**](https://github.com/kubescape/kubescape) · Kubescape is an open-source Kubernetes security… (CNCF) | [docs(gitlab): document protected image identifiers and recovery](https://github.com/kubescape/kubescape/pull/7456) · [fix(scan): reject --submit and policy flags on image scans](https://github.com/kubescape/kubescape/pull/7425) · [docs(cli-reference): document C-0236 cosign policy inputs](https://github.com/kubescape/kubescape/pull/7455) · [fix(xmlsafe): reject invalid rune ranges in IsIllegalChar](https://github.com/kubescape/kubescape/pull/7424) · **15 merged** |
+| [**meshery**](https://github.com/meshery/meshery) · Meshery, the cloud native manager (CNCF) | [fix(mesheryctl): validate system start flags and fix --reset config handling](https://github.com/meshery/meshery/pull/26890) · [fix: replace curly quotes in DCO example, update perf profile load generator display, and quote ADAPTER\_URLS in Makefile](https://github.com/meshery/meshery/pull/26832) · [\[CI\] Open pull request for model generator updates](https://github.com/meshery/meshery/pull/26113) · [fix(server): reject published visibility on local provider design saves](https://github.com/meshery/meshery/pull/26042) · **15 merged** |
+| [**sugarlabs/musicblocks**](https://github.com/sugarlabs/musicblocks) · Music Blocks -- A musical microworld | [fix(blocks): label collapsed phrase maker block as phrase maker](https://github.com/sugarlabs/musicblocks/pull/11535) · [docs(guide): fix broken voices image markup in Chinese guide](https://github.com/sugarlabs/musicblocks/pull/11537) · [docs(guide): fix JavaScript API link in Portuguese guide](https://github.com/sugarlabs/musicblocks/pull/11536) · **3 merged** |
+| [**kjaid0341-creator/VEHICLE-MANAGEMENT-**](https://github.com/kjaid0341-creator/VEHICLE-MANAGEMENT-) | [feat(vehicle): add input validation and centralized error handler (cl…](https://github.com/kjaid0341-creator/VEHICLE-MANAGEMENT-/pull/9) · [fix(auth): block self-assigned admin role on registration (closes #3)](https://github.com/kjaid0341-creator/VEHICLE-MANAGEMENT-/pull/7) · [feat(backend): add backend API with authentication and vehicle manage…](https://github.com/kjaid0341-creator/VEHICLE-MANAGEMENT-/pull/1) · **3 merged** |
+| [**backstage**](https://github.com/backstage/backstage) · Backstage is an open framework for building… (CNCF) | [catalog: use presentation API in EntityHeader](https://github.com/backstage/backstage/pull/37121) · **1 merged** |
+| [**kubescape/kubescape.io**](https://github.com/kubescape/kubescape.io) · kubescape.io website (CNCF) | [docs(controls): add missing control pages for C-0285 to C-0327](https://github.com/kubescape/kubescape.io/pull/218) · **1 merged** |
+| [**openvinotoolkit/openvino**](https://github.com/openvinotoolkit/openvino) · OpenVINO™ is an open source toolkit for… | [\[DOCS\] Fix spelling typos in Markdown documentation](https://github.com/openvinotoolkit/openvino/pull/40449) · **1 merged** |
+| [**arnavarya001/PeakCut-Clipping**](https://github.com/arnavarya001/PeakCut-Clipping) | [Bulk Post / 1-Click Multi-Video Publishing for Selected Clips](https://github.com/arnavarya001/PeakCut-Clipping/pull/2) · **1 merged** |
+
+<sub>**In review right now** — 19 open PRs across 12 projects, including: [meshery #26968](https://github.com/meshery/meshery/pull/26968) · [meshery #26961](https://github.com/meshery/meshery/pull/26961) · [kubescape #7454](https://github.com/kubescape/kubescape/pull/7454) · [musicblocks #11632](https://github.com/sugarlabs/musicblocks/pull/11632) · [musicblocks #11631](https://github.com/sugarlabs/musicblocks/pull/11631)</sub>
 <!--OSS:END-->
 
 <hr>
