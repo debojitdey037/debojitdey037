@@ -71,6 +71,7 @@
 | [**backstage**](https://github.com/backstage/backstage) · Backstage is an open framework for building… (CNCF) | [catalog: use presentation API in EntityHeader](https://github.com/backstage/backstage/pull/37121) · **1 merged** |
 | [**kubescape/kubescape.io**](https://github.com/kubescape/kubescape.io) · kubescape.io website (CNCF) | [docs(controls): add missing control pages for C-0285 to C-0327](https://github.com/kubescape/kubescape.io/pull/218) · **1 merged** |
 | [**openvinotoolkit/openvino**](https://github.com/openvinotoolkit/openvino) · OpenVINO™ is an open source toolkit for… | [\[DOCS\] Fix spelling typos in Markdown documentation](https://github.com/openvinotoolkit/openvino/pull/40449) · **1 merged** |
+| [**oppia**](https://github.com/oppia/oppia) · Free online learning platform | [Fix #22002: Add regression test for unsupported HTTP methods on OppiaRootPage](https://github.com/oppia/oppia/pull/28386) · **1 merged** |
 
 <sub>**In review right now** — 21 open PRs across 15 projects, including: [regolibrary #1176](https://github.com/kubescape/regolibrary/pull/1176) · [project-governance #50](https://github.com/kubescape/project-governance/pull/50) · [node-agent #1447](https://github.com/kubescape/node-agent/pull/1447) · [helm-charts #1136](https://github.com/kubescape/helm-charts/pull/1136) · [musicblocks #11820](https://github.com/sugarlabs/musicblocks/pull/11820)</sub>
 <!--OSS:END-->
