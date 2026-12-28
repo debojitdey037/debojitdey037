@@ -2,7 +2,10 @@ name: Update open-source section
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 1 * * *" # 06:30 IST daily
+    - cron: "*/5 * * * *" # every 5 minutes (GitHub may delay runs)
+concurrency:
+  group: update-readme
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
