@@ -60,7 +60,7 @@
 <!--OSS:START-->
 ## 🧩 Open-source contributions
 
-**81 merged pull requests** across 8 upstream projects. [See all merged PRs →](https://github.com/pulls?q=is%3Apr%20author%3Adebojitdey037%20-user%3Adebojitdey037%20is%3Amerged)
+**83 merged pull requests** across 10 upstream projects. [See all merged PRs →](https://github.com/pulls?q=is%3Apr%20author%3Adebojitdey037%20-user%3Adebojitdey037%20is%3Amerged)
 
 | Project | Merged work |
 | --- | --- |
@@ -68,14 +68,14 @@
 | [**meshery**](https://github.com/meshery/meshery) · Meshery, the cloud native manager (CNCF) | [fix(ui): normalize internal extension href URIs in prepareHref](https://github.com/meshery/meshery/pull/27373) · [fix(mesheryctl): ignore NotFound when deleting CRs and CRDs in system stop](https://github.com/meshery/meshery/pull/26968) · [fix(mesheryctl): handle Docker daemon startup and readiness per OS](https://github.com/meshery/meshery/pull/26961) · [fix(mesheryctl): validate system start flags and fix --reset config handling](https://github.com/meshery/meshery/pull/26890) · **18 merged** |
 | [**kubescape**](https://github.com/kubescape/kubescape) · Kubescape is an open-source Kubernetes security… (CNCF) | [fix(scan): honor skip annotations on pod templates](https://github.com/kubescape/kubescape/pull/7568) · [fix(scan): keep Kustomize Helm inputs and nested charts inside the cloned repository](https://github.com/kubescape/kubescape/pull/7454) · [docs(gitlab): document protected image identifiers and recovery](https://github.com/kubescape/kubescape/pull/7456) · [fix(scan): reject --submit and policy flags on image scans](https://github.com/kubescape/kubescape/pull/7425) · **17 merged** |
 | [**sugarlabs/musicblocks**](https://github.com/sugarlabs/musicblocks) · Music Blocks -- A musical microworld | [docs: fix internal anchor links in README](https://github.com/sugarlabs/musicblocks/pull/11630) · [docs(guide-ja): fix broken in-page anchor links](https://github.com/sugarlabs/musicblocks/pull/11631) · [docs(debugging): repair broken section links](https://github.com/sugarlabs/musicblocks/pull/11632) · [fix(blocks): label collapsed phrase maker block as phrase maker](https://github.com/sugarlabs/musicblocks/pull/11535) · **6 merged** |
+| [**kubescape/node-agent**](https://github.com/kubescape/node-agent) · Kubescape eBPF agent 🥷🏻 (CNCF) | [fix(filetree): verify sampled metadata around hashing](https://github.com/kubescape/node-agent/pull/1447) · **1 merged** |
+| [**kubescape/regolibrary**](https://github.com/kubescape/regolibrary) · The regolibrary package contains the controls… (CNCF) | [fix(rules): recognize StatefulSet and Job pod labels in C-0293 and C-0299](https://github.com/kubescape/regolibrary/pull/1176) · **1 merged** |
 | [**oppia**](https://github.com/oppia/oppia) · A free, online learning platform to make quality… | [Fix #22002: Add regression test for unsupported HTTP methods on OppiaRootPage](https://github.com/oppia/oppia/pull/28386) · **1 merged** |
 | [**backstage**](https://github.com/backstage/backstage) · Backstage is an open framework for building… (CNCF) | [catalog: use presentation API in EntityHeader](https://github.com/backstage/backstage/pull/37121) · **1 merged** |
 | [**kubescape/kubescape.io**](https://github.com/kubescape/kubescape.io) · kubescape.io website (CNCF) | [docs(controls): add missing control pages for C-0285 to C-0327](https://github.com/kubescape/kubescape.io/pull/218) · **1 merged** |
-| [**kubescape/node-agent**](https://github.com/kubescape/node-agent) · Kubescape's in-cluster node agent (CNCF) | [fix(filetree): verify sampled metadata around hashing](https://github.com/kubescape/node-agent/pull/1447) · **1 merged** |
-| [**kubescape/regolibrary**](https://github.com/kubescape/regolibrary) · Kubescape's Rego rules and controls library (CNCF) | [fix(rules): recognize StatefulSet and Job pod labels in C-0293 and C-0299](https://github.com/kubescape/regolibrary/pull/1176) · **1 merged** |
 | [**openvinotoolkit/openvino**](https://github.com/openvinotoolkit/openvino) · OpenVINO™ is an open source toolkit for… | [\[DOCS\] Fix spelling typos in Markdown documentation](https://github.com/openvinotoolkit/openvino/pull/40449) · **1 merged** |
 
-<sub>**In review right now** — 20 open PRs across 14 projects, including: [meshery #27374](https://github.com/meshery/meshery/pull/27374) · [regolibrary #1176](https://github.com/kubescape/regolibrary/pull/1176) · [project-governance #50](https://github.com/kubescape/project-governance/pull/50) · [node-agent #1447](https://github.com/kubescape/node-agent/pull/1447) · [helm-charts #1136](https://github.com/kubescape/helm-charts/pull/1136)</sub>
+<sub>**In review right now** — 19 open PRs across 12 projects, including: [meshery #27377](https://github.com/meshery/meshery/pull/27377) · [meshery #27374](https://github.com/meshery/meshery/pull/27374) · [project-governance #50](https://github.com/kubescape/project-governance/pull/50) · [helm-charts #1136](https://github.com/kubescape/helm-charts/pull/1136) · [musicblocks #11820](https://github.com/sugarlabs/musicblocks/pull/11820)</sub>
 <!--OSS:END-->
 
 <hr>
